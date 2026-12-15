@@ -1,0 +1,96 @@
+/* ==========================================================================
+   Privacy Policy & Accessibility Statement
+   Each page keeps three copies of its text (desktop / tablet / mobile),
+   because the original layout breaks the lines and spacing differently in each.
+   When you edit the text, edit all three copies (.legal--d, .legal--t, .legal--m).
+   ========================================================================== */
+
+.legal-page .page { justify-content: flex-end; }
+.legal { display: contents; color: var(--ink); }
+.legal-title { font-weight: 600; font-size: 30px; line-height: 60px; white-space: nowrap; }
+.legal h2 { font-weight: 400; line-height: 40px; }
+.legal p, .legal li { white-space: pre-wrap; }
+.legal ul { white-space: normal; }
+.legal .b, .legal strong { font-weight: 700; }
+.legal .mix { line-height: 0; }
+.legal .sp { height: 20px; }
+.legal .sp.l40 { height: 40px; }
+.legal .f14 { font-size: 14px; } .legal .f16 { font-size: 16px; } .legal .f20 { font-size: 20px; } .legal .f22 { font-size: 22px; }
+.legal .l20 { line-height: 20px; } .legal .l30 { line-height: 30px; } .legal .l40 { line-height: 40px; }
+.legal a { text-decoration: underline; text-underline-position: from-font; text-decoration-thickness: from-font; }
+.legal a:hover { color: var(--blue); }
+.legal li { margin-inline-start: 24px; }
+.legal li::before { content: "\2022"; display: inline-block; width: 1.5em; margin-left: -1.5em; text-align: center; font-size: 16px; line-height: 20px; font-weight: 400; }
+.legal--d h2, .legal--t h2 { font-size: 22px; }
+.legal--m h2 { font-size: 20px; }
+.legal--m li { margin-inline-start: 21px; }
+.legal--m li::before { font-size: 14px; }
+
+/* Header sits 2px lower on these pages in the original (desktop + tablet) */
+@media (min-width: 800px) { .legal-page .site-header { top: 2px; } }
+
+/* ---------- Privacy: blocks are placed at fixed offsets ---------- */
+@media (min-width: 1440px) {
+  .privacy .page { min-height: max(100dvh, 2860px); gap: 50px; }
+}
+@media (min-width: 800px) and (max-width: 1439.98px) {
+  .privacy .page { min-height: max(100dvh, 3027px); }
+}
+@media (max-width: 799.98px) {
+  .privacy .page { min-height: max(100dvh, 3725px); gap: 50px; }
+}
+.privacy .legal--d { font-size: 16px; line-height: 20px; }
+.privacy .legal--d .legal-title { position: absolute; left: 273px; top: 194px; }
+.privacy .legal--d .lb-1 { position: absolute; left: 273px; right: 273px; top: 304px; }
+.privacy .legal--d .lb-2 { position: absolute; left: 273px; right: 273px; top: 874px; }
+.privacy .legal--d .lb-3 { position: absolute; left: 273px; right: 273px; top: 1157px; }
+.privacy .legal--d .lb-4 { position: absolute; left: 273px; right: 273px; top: 1590px; }
+.privacy .legal--d .lb-5 { position: absolute; left: 273px; right: 273px; top: 1843px; }
+.privacy .legal--d .lb-6 { position: absolute; left: 273px; right: 273px; top: 2061px; }
+.privacy .legal--t { font-size: 16px; line-height: 20px; }
+.privacy .legal--t .legal-title { position: absolute; left: 87px; top: 150px; }
+.privacy .legal--t .lb-1 { position: absolute; left: 87px; right: 87px; top: 260px; }
+.privacy .legal--t .lb-2 { position: absolute; left: 87px; right: 87px; top: 950px; }
+.privacy .legal--t .lb-3 { position: absolute; left: 87px; right: 87px; top: 1233px; }
+.privacy .legal--t .lb-4 { position: absolute; left: 87px; right: 87px; top: 1706px; }
+.privacy .legal--t .lb-5 { position: absolute; left: 87px; right: 87px; top: 1979px; }
+.privacy .legal--t .lb-6 { position: absolute; left: 87px; right: 87px; top: 2227px; }
+.privacy .legal--m { font-size: 14px; line-height: 20px; }
+.privacy .legal--m .legal-title { position: absolute; left: 24px; top: 133px; }
+.privacy .legal--m .lb-1 { position: absolute; left: 24px; right: 24px; top: 243px; }
+.privacy .legal--m .lb-2 { position: absolute; left: 24px; right: 24px; top: 1133px; }
+.privacy .legal--m .lb-3 { position: absolute; left: 24px; right: 24px; top: 1506px; }
+.privacy .legal--m .lb-4 { position: absolute; left: 24px; right: 24px; top: 2119px; }
+.privacy .legal--m .lb-5 { position: absolute; left: 24px; right: 24px; top: 2552px; }
+.privacy .legal--m .lb-6 { position: absolute; left: 24px; right: 24px; top: 2860px; }
+
+/* ---------- Accessibility: blocks flow down the page, 50px apart ---------- */
+.accessibility .page { gap: 50px; }
+.accessibility .legal-title { position: relative; flex-shrink: 0; }
+@media (min-width: 1440px) { .accessibility .page { min-height: max(100dvh, 2067px); } }
+@media (min-width: 800px) and (max-width: 1439.98px) { .accessibility .page { min-height: max(100dvh, 2269px); } }
+@media (max-width: 799.98px) { .accessibility .page { min-height: max(100dvh, 2947px); } }
+.accessibility .legal--d { font-size: 16px; line-height: 20px; }
+.accessibility .legal--d { display: contents; }
+.accessibility .legal--d .lb-1 { position: relative; width: 894px; flex-shrink: 0; }
+.accessibility .legal--d .lb-2 { position: relative; width: 894px; flex-shrink: 0; }
+.accessibility .legal--d .lb-3 { position: relative; width: 894px; flex-shrink: 0; }
+.accessibility .legal--t { font-size: 16px; line-height: 20px; }
+.accessibility .legal--t { display: contents; }
+.accessibility .legal--t .lb-1 { position: relative; width: 626px; flex-shrink: 0; }
+.accessibility .legal--t .lb-2 { position: relative; width: 626px; flex-shrink: 0; }
+.accessibility .legal--t .lb-3 { position: relative; width: 626px; flex-shrink: 0; }
+.accessibility .legal--m { font-size: 14px; line-height: 20px; }
+.accessibility .legal--m { display: contents; }
+.accessibility .legal--m .lb-1 { position: relative; width: 382px; flex-shrink: 0; }
+.accessibility .legal--m .lb-2 { position: relative; width: 382px; flex-shrink: 0; }
+.accessibility .legal--m .lb-3 { position: relative; width: 382px; flex-shrink: 0; }
+
+/* Desktop: the footer on these pages is a fixed 1440px wide, centered */
+@media (min-width: 1440px) { .legal-page .site-footer { width: 1440px; } }
+
+/* ---------- 404 ---------- */
+.not-found .page { min-height: 100dvh; }
+.nf { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 140px 24px 80px; text-align: center; font-size: 18px; line-height: 28px; }
+.nf-actions { display: flex; gap: 20px; margin-top: 10px; }
+.nf .btn-primary, .nf .btn-secondary { height: 36px; }

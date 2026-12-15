@@ -1,0 +1,10 @@
+{
+  "name": "shira-eshel-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "shira-eshel.com — static site (HTML, CSS, vanilla JS). No build step.",
+  "scripts": {
+    "dev": "npx --yes http-server site -p 8080 -c-1",
+    "deploy": "npx --yes wrangler pages deploy site --project-name shira-eshel"
+  }
+}

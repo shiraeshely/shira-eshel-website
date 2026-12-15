@@ -1,0 +1,221 @@
+/* ==========================================================================
+   Shira Eshel — shared styles (fonts, reset, header, footer, buttons)
+   Breakpoints (same as the original Figma Sites build):
+     Desktop  >= 1440px
+     Tablet   800px – 1439px
+     Mobile   < 800px
+   ========================================================================== */
+
+/* ---------- Fonts ----------
+   Poppins, self-hosted. These are the exact font files the original site used,
+   split by character range so a page only downloads what it needs. */
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 300; font-display: block; src: url("../fonts/Poppins-Light-english.woff2") format("woff2"); unicode-range: U+0000-00A0, U+00A2-00A9, U+00AC-00AE, U+00B0-00B7, U+00B9-00BA, U+00BC-00BE, U+00D7, U+00F7, U+2000-206F, U+2074, U+20AC, U+2122, U+2190-21BB, U+2212, U+2215, U+F8FF, U+FEFF, U+FFFD; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 300; font-display: block; src: url("../fonts/Poppins-Light-rest-latin.woff2") format("woff2"); unicode-range: U+00A1, U+00AA-00AB, U+00AF, U+00B8, U+00BB, U+00BF-00D6, U+00D8-00F6, U+00F8-00FF, U+0131, U+0152-0153, U+02B0-02FF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 300; font-display: block; src: url("../fonts/Poppins-Light-latin-extended-a.woff2") format("woff2"); unicode-range: U+0100-0130, U+0132-0151, U+0154-017F; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 300; font-display: block; src: url("../fonts/Poppins-Light-latin-extended-b.woff2") format("woff2"); unicode-range: U+0180-024F; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 300; font-display: block; src: url("../fonts/Poppins-Light-latin-extended-additional.woff2") format("woff2"); unicode-range: U+1E00-1EFF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 300; font-display: block; src: url("../fonts/Poppins-Light-rest.woff2") format("woff2"); unicode-range: U+0250-02AF, U+0300-1DFF, U+1F00-1FFF, U+2070-2073, U+2075-20AB, U+20AD-2121, U+2123-218F, U+21BC-2211, U+2213-2214, U+2216-F8FE, U+F900-FEFE, U+FF00-FFFC, U+FFFE-FFFF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 400; font-display: block; src: url("../fonts/Poppins-Regular-english.woff2") format("woff2"); unicode-range: U+0000-00A0, U+00A2-00A9, U+00AC-00AE, U+00B0-00B7, U+00B9-00BA, U+00BC-00BE, U+00D7, U+00F7, U+2000-206F, U+2074, U+20AC, U+2122, U+2190-21BB, U+2212, U+2215, U+F8FF, U+FEFF, U+FFFD; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 400; font-display: block; src: url("../fonts/Poppins-Regular-rest-latin.woff2") format("woff2"); unicode-range: U+00A1, U+00AA-00AB, U+00AF, U+00B8, U+00BB, U+00BF-00D6, U+00D8-00F6, U+00F8-00FF, U+0131, U+0152-0153, U+02B0-02FF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 400; font-display: block; src: url("../fonts/Poppins-Regular-latin-extended-a.woff2") format("woff2"); unicode-range: U+0100-0130, U+0132-0151, U+0154-017F; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 400; font-display: block; src: url("../fonts/Poppins-Regular-latin-extended-b.woff2") format("woff2"); unicode-range: U+0180-024F; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 400; font-display: block; src: url("../fonts/Poppins-Regular-latin-extended-additional.woff2") format("woff2"); unicode-range: U+1E00-1EFF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 400; font-display: block; src: url("../fonts/Poppins-Regular-rest.woff2") format("woff2"); unicode-range: U+0250-02AF, U+0300-1DFF, U+1F00-1FFF, U+2070-2073, U+2075-20AB, U+20AD-2121, U+2123-218F, U+21BC-2211, U+2213-2214, U+2216-F8FE, U+F900-FEFE, U+FF00-FFFC, U+FFFE-FFFF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: block; src: url("../fonts/Poppins-SemiBold-english.woff2") format("woff2"); unicode-range: U+0000-00A0, U+00A2-00A9, U+00AC-00AE, U+00B0-00B7, U+00B9-00BA, U+00BC-00BE, U+00D7, U+00F7, U+2000-206F, U+2074, U+20AC, U+2122, U+2190-21BB, U+2212, U+2215, U+F8FF, U+FEFF, U+FFFD; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: block; src: url("../fonts/Poppins-SemiBold-rest-latin.woff2") format("woff2"); unicode-range: U+00A1, U+00AA-00AB, U+00AF, U+00B8, U+00BB, U+00BF-00D6, U+00D8-00F6, U+00F8-00FF, U+0131, U+0152-0153, U+02B0-02FF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: block; src: url("../fonts/Poppins-SemiBold-latin-extended-a.woff2") format("woff2"); unicode-range: U+0100-0130, U+0132-0151, U+0154-017F; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: block; src: url("../fonts/Poppins-SemiBold-latin-extended-b.woff2") format("woff2"); unicode-range: U+0180-024F; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: block; src: url("../fonts/Poppins-SemiBold-latin-extended-additional.woff2") format("woff2"); unicode-range: U+1E00-1EFF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: block; src: url("../fonts/Poppins-SemiBold-rest.woff2") format("woff2"); unicode-range: U+0250-02AF, U+0300-1DFF, U+1F00-1FFF, U+2070-2073, U+2075-20AB, U+20AD-2121, U+2123-218F, U+21BC-2211, U+2213-2214, U+2216-F8FE, U+F900-FEFE, U+FF00-FFFC, U+FFFE-FFFF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: block; src: url("../fonts/Poppins-Bold-english.woff2") format("woff2"); unicode-range: U+0000-00A0, U+00A2-00A9, U+00AC-00AE, U+00B0-00B7, U+00B9-00BA, U+00BC-00BE, U+00D7, U+00F7, U+2000-206F, U+2074, U+20AC, U+2122, U+2190-21BB, U+2212, U+2215, U+F8FF, U+FEFF, U+FFFD; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: block; src: url("../fonts/Poppins-Bold-rest-latin.woff2") format("woff2"); unicode-range: U+00A1, U+00AA-00AB, U+00AF, U+00B8, U+00BB, U+00BF-00D6, U+00D8-00F6, U+00F8-00FF, U+0131, U+0152-0153, U+02B0-02FF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: block; src: url("../fonts/Poppins-Bold-latin-extended-a.woff2") format("woff2"); unicode-range: U+0100-0130, U+0132-0151, U+0154-017F; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: block; src: url("../fonts/Poppins-Bold-latin-extended-b.woff2") format("woff2"); unicode-range: U+0180-024F; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: block; src: url("../fonts/Poppins-Bold-latin-extended-additional.woff2") format("woff2"); unicode-range: U+1E00-1EFF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: block; src: url("../fonts/Poppins-Bold-rest.woff2") format("woff2"); unicode-range: U+0250-02AF, U+0300-1DFF, U+1F00-1FFF, U+2070-2073, U+2075-20AB, U+20AD-2121, U+2123-218F, U+21BC-2211, U+2213-2214, U+2216-F8FE, U+F900-FEFE, U+FF00-FFFC, U+FFFE-FFFF; }
+
+/* ---------- Tokens ---------- */
+:root {
+  --ink: #262626;
+  --muted: #767676;
+  --blue: #1f7cc1;
+  --blue-dark: #195b8d;
+  --chip: #f0f9ff;
+  --chip-hover: #d9efff;
+  --card-shadow: 2px 2px 4px 0 rgba(0, 0, 0, 0.1);
+  --spring: cubic-bezier(0.34, 1.3, 0.64, 1);   /* stands in for Figma's "gentle spring" */
+  --font: "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ---------- Reset ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; scroll-behavior: auto; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: var(--font); font-weight: 400;
+  font-synthesis: none; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+h1, h2, h3, h4, p, ul, li, figure { margin: 0; padding: 0; font-weight: inherit; font-size: inherit; }
+ul { list-style: none; }
+img, video, svg { display: block; max-width: none; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip-link { position: fixed; left: 12px; top: -60px; z-index: 10001; background: #fff; color: var(--ink); padding: 8px 14px; border-radius: 30px; box-shadow: var(--card-shadow); }
+.skip-link:focus { top: 12px; }
+
+/* Show / hide per breakpoint */
+@media (min-width: 1440px) { .t-only, .m-only, .tm-only { display: none !important; } }
+@media (min-width: 800px) and (max-width: 1439.98px) { .d-only, .m-only, .dm-only { display: none !important; } }
+@media (max-width: 799.98px) { .d-only, .t-only, .dt-only { display: none !important; } }
+
+/* ---------- Page frame ---------- */
+/* Every page is a centered column of fixed-height sections, like the Figma breakpoint frame. */
+.page { position: relative; display: flex; flex-direction: column; align-items: center; width: 100%; min-height: 100dvh; overflow: clip; background: #fff; }
+.page > section, .page > footer, .page > .dots-band { position: relative; flex-shrink: 0; }
+.abs { position: absolute; }
+
+/* ---------- Ring dots (decorative) ---------- */
+.dots { position: absolute; display: flex; align-items: center; gap: 15px; pointer-events: none; }
+.dots i { display: block; flex-shrink: 0; width: var(--d, 8px); height: var(--d, 8px); background: url("../icons/dot.svg") center / 100% 100% no-repeat; }
+
+/* ---------- Header ---------- */
+.site-header { position: fixed; left: 0; right: 0; top: 0; z-index: 9999; background: #fff; }
+.site-header .logo { position: absolute; display: block; aspect-ratio: 2183 / 879; }
+.site-header .logo img { width: 100%; height: 100%; object-fit: cover; }
+.site-nav { position: absolute; display: flex; align-items: center; justify-content: flex-end; }
+.site-nav a { display: block; color: var(--muted); white-space: nowrap; text-align: center; line-height: normal;
+  transition: color 0.64s var(--spring); }
+.site-nav a[data-hover]:hover { color: #000; }
+.menu-toggle, .mobile-menu { display: none; }
+
+@media (min-width: 1440px) {
+  .site-header { height: 90px; box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.1); }
+  .site-header .logo { left: 120px; top: 19px; width: 126.771px; height: 51.045px; }
+  .site-nav { right: 120px; top: 34px; width: 460px; gap: 30px; }
+  .site-nav a { font-size: 17px; }
+}
+@media (min-width: 800px) and (max-width: 1439.98px) {
+  .site-header { height: 60px; background: transparent; }
+  .site-header .bar { position: absolute; inset: 0; background: #fff; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1)); }
+  .site-header .logo { left: 30px; top: 16px; width: 69px; height: 27px; }
+  .site-header .logo img { position: absolute; left: 0; right: 0; top: 50%; height: auto; aspect-ratio: 2183 / 879; transform: translateY(-50%); }
+  .site-nav { right: 31px; top: 22px; bottom: 17px; gap: 20px; }
+  .site-nav a { font-size: 14px; }
+}
+@media (max-width: 799.98px) {
+  .site-header { height: 60px; display: flex; flex-direction: column; background: transparent; }
+  .site-header .bar { position: relative; height: 60px; flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 25px; background: #fff; z-index: 1; }
+  .site-header .logo { position: relative; width: 87px; height: 35px; flex-shrink: 0; }
+  .site-nav { display: none; }
+  .menu-toggle { display: block; position: relative; width: 25px; height: 25px; flex-shrink: 0; }
+  .menu-toggle img { position: absolute; inset: 0; width: 100%; height: 100%; transition: opacity 0.3s cubic-bezier(0.215, 0.61, 0.355, 1); }
+  .menu-toggle .ic-close { opacity: 0; }
+  .site-header.is-open .menu-toggle .ic-open { opacity: 0; }
+  .site-header.is-open .menu-toggle .ic-close { opacity: 1; }
+  .site-header.is-open { height: 348px; background: #fff; box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.08); }
+  .site-header.is-open .bar { filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1)); }
+  .mobile-menu { display: block; position: relative; height: 288px; visibility: hidden; opacity: 0; transition: opacity 0.3s cubic-bezier(0.215, 0.61, 0.355, 1), visibility 0s 0.3s; }
+  .site-header.is-open .mobile-menu { visibility: visible; opacity: 1; transition: opacity 0.3s cubic-bezier(0.215, 0.61, 0.355, 1); }
+  .mobile-menu a.m-link { position: absolute; left: 25px; height: 30px; font-size: 20px; line-height: normal; color: var(--ink); white-space: nowrap; }
+  .mobile-menu .m-link:nth-child(1) { top: 24px; }
+  .mobile-menu .m-link:nth-child(2) { top: 74px; }
+  .mobile-menu .m-link:nth-child(3) { top: 124px; }
+  .mobile-menu .m-link:nth-child(4) { top: 174px; }
+  .mobile-menu .btn-more { position: absolute; left: 25px; top: 224px; }
+}
+
+/* ---------- Buttons ---------- */
+/* Primary (filled blue) and secondary (outlined) pill buttons */
+.btn-primary, .btn-secondary { position: relative; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  border-radius: 30px; white-space: nowrap; font-size: 18px; line-height: 35px; padding: 1px 15px 0; }
+.btn-primary { background: var(--blue); color: #fff; transition: background-color 0.3s ease-in; }
+.btn-primary:hover { background: var(--blue-dark); }
+.btn-secondary { background: #fafafa; color: var(--ink); padding: 1px 24px 0; transition: background-color 0.3s ease-in; }
+.btn-secondary::after { content: ""; position: absolute; inset: 0; border: 0.3px solid #000; border-radius: 30px; pointer-events: none; }
+.btn-secondary:hover { background: #f4f4f4; }
+
+/* "See More →" outline button (also "Let's Talk →" in the mobile menu) */
+.btn-more { position: absolute; display: flex; align-items: center; justify-content: center; gap: 10px; width: 153px; height: 36px;
+  padding: 1px 24px 0; border: 1px solid var(--ink); border-radius: 50px; color: var(--ink); font-size: 18px; line-height: 35px; white-space: nowrap; }
+.btn-more .arrow { position: relative; width: 24px; height: 24px; flex-shrink: 0; transform: rotate(180deg) translateX(0); transition: transform 1.2s cubic-bezier(0.3, 1.45, 0.5, 1); }
+.btn-more .arrow img { width: 100%; height: 100%; }
+.btn-more:hover .arrow { transform: rotate(180deg) translateX(-7px); }
+.btn-more.lets-talk { width: 153px; }
+
+/* Small chip link used on the contact cards */
+.chip { position: absolute; display: flex; align-items: center; justify-content: center; padding: 0 13px; border-radius: 30px;
+  background: var(--chip); filter: drop-shadow(1px 1px 1px rgba(0, 0, 0, 0.1)); font-size: 14px; line-height: 20px; white-space: nowrap; color: var(--ink);
+  transition: background-color 0.3s ease-in; }
+.chip:hover { background: var(--chip-hover); }
+
+/* ---------- Dotted band above the footer ---------- */
+.dots-band { height: 8px; overflow: visible; }
+.dots-band img { position: absolute; top: 0; bottom: 0; height: 8px; }
+@media (min-width: 1440px) {
+  .dots-band { width: 1440px; }
+  .dots-band img { left: -36.74%; right: -39.93%; width: 2544px; }
+}
+@media (min-width: 800px) and (max-width: 1439.98px) {
+  .dots-band { width: 1222px; }
+  .dots-band img { left: -43.29%; right: -47.05%; width: 2326px; }
+}
+@media (max-width: 799.98px) { .dots-band { display: none; } }
+
+/* ---------- Footer ---------- */
+.site-footer { width: 100%; background: #fff; color: var(--ink); }
+.site-footer a.f-link:hover { color: var(--blue); }  /* Figma: instant swap to blue on hover */
+.site-footer .f-logo { position: absolute; display: block; aspect-ratio: 2183 / 879; }
+.site-footer .f-logo img { width: 100%; height: 100%; object-fit: cover; }
+.site-footer .f-title { position: absolute; font-weight: 600; line-height: 20px; white-space: nowrap; }
+.site-footer .f-link { position: absolute; display: block; font-weight: 300; font-size: 16px; line-height: 20px; white-space: nowrap; }
+.site-footer .f-copy { position: absolute; line-height: 20px; white-space: nowrap; }
+
+@media (min-width: 800px) {
+  .site-footer .f-brand { position: absolute; top: 58px; width: 243px; height: 153.283px; }
+  .site-footer .f-logo { left: 0; top: 0; width: 182px; height: 73.284px; }
+  .site-footer .f-legal { display: contents; }
+  .site-footer .f-privacy { left: 0; top: 93.28px; }
+  .site-footer .f-access { left: 67px; top: 93.28px; }
+  .site-footer .f-copy { left: 0; right: 0; top: 133.28px; font-size: 13px; text-align: center; }
+  .site-footer .f-contact { position: absolute; top: 58px; left: calc(50% + 80.5px); width: 191px; height: 90px; transform: translateX(-50%); }
+  .site-footer .f-social { position: absolute; top: 58px; width: 82px; height: 150px; }
+  .site-footer .f-title { left: 0; top: 0; font-size: 15px; }
+  .site-footer .f-contact .f-link:nth-of-type(1), .site-footer .f-social .f-link:nth-of-type(1) { top: 40px; }
+  .site-footer .f-contact .f-link:nth-of-type(2), .site-footer .f-social .f-link:nth-of-type(2) { top: 70px; }
+  .site-footer .f-social .f-link:nth-of-type(3) { top: 100px; }
+  .site-footer .f-social .f-link:nth-of-type(4) { top: 130px; }
+  .site-footer .f-contact .f-link, .site-footer .f-social .f-link { left: 0; }
+}
+@media (min-width: 1440px) {
+  .site-footer { height: 325px; }
+  .site-footer .f-brand { left: 262px; }
+  .site-footer .f-social { right: 262px; }
+}
+@media (min-width: 800px) and (max-width: 1439.98px) {
+  .site-footer { height: 326px; }
+  .site-footer .f-brand { left: 54px; }
+  .site-footer .f-social { right: 54px; }
+}
+@media (max-width: 799.98px) {
+  .site-footer { height: 403px; }
+  .site-footer .f-brand, .site-footer .f-contact, .site-footer .f-social, .site-footer .f-legal { display: contents; }
+  .site-footer .f-logo { left: 68.37%; right: 9.53%; bottom: 49.75px; }
+  .site-footer .f-title { font-size: 16px; left: 46px; }
+  .site-footer .f-contact .f-title { top: 54px; }
+  .site-footer .f-social .f-title { top: 174px; }
+  .site-footer .f-phone { left: 44px; top: 94px; }
+  .site-footer .f-email { left: 46px; top: 134px; }
+  .site-footer .f-ig { left: 46px; top: 214px; }
+  .site-footer .f-fb { left: 148px; top: 214px; }
+  .site-footer .f-li { left: 46px; top: 254px; }
+  .site-footer .f-be { left: 148px; top: 254px; }
+  .site-footer .f-privacy { left: 46px; top: 294px; }
+  .site-footer .f-access { left: 148px; top: 294px; }
+  .site-footer .f-copy { left: 139.5px; top: 333.73px; font-size: 10px; transform: translateX(-50%); text-align: center; }
+  .site-footer .f-dots { left: 46px; top: 5.96%; width: 223px; height: 8px; transform: rotate(180deg); }
+}
+@media (min-width: 800px) { .site-footer .f-dots { display: none; } }
+
+/* Reduced motion: no intro slide, no springs */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
