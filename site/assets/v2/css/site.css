@@ -232,8 +232,6 @@ img,video{max-width:100%}
   .cta-card{border-radius:26px}
   .cta-in{padding:44px 24px;border-radius:25px}
   .cta-lp{margin:24px 0 -4px}
-  /* home Selected work: arrow in a blue round button on phones */
-  #work .ka-arrow{display:inline-grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:#7FA2FF;color:#0E0F12 !important;font-size:20px !important;line-height:1;box-shadow:0 8px 24px rgba(127,162,255,0.28)}
   section.stats[style]{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:32px 18px !important}
   section.stats [style*="font-size: 64px"]{font-size:36px !important}
   section.stats [style*="font-size: 15px"]{font-size:14px !important}
